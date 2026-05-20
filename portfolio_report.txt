@@ -1,0 +1,17 @@
+Stock Portfolio Report
+----------------------
+GOOGL: 1500 shares = $210000
+AMZN: 1700 shares = $255000
+TSLA: 2000 shares = $500000
+
+Total Investment Value = $965000Stock Portfolio Report
+----------------------
+AAPL: 1200 shares = $216000
+GOOGL: 1500 shares = $210000
+AMZN: 1700 shares = $255000
+
+Total Investment Value = $681000Stock Portfolio Report
+----------------------
+TSLA: 1000 shares = $250000
+
+Total Investment Value = $250000
